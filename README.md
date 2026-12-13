@@ -1,7 +1,5 @@
-- 👋 Hi, I’m Tristan
+<img src="banner.svg" width="100%" alt="Tristan Bliemer, software developer in The Hague, above a dark pond with ASCII koi and lily pads">
 
+I'm a software developer based in The Hague, the Netherlands.
 
-<!---
-Triistan/Triistan is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+[Portfolio](https://tabliemer.dev) · [tabliemer@pm.me](mailto:tabliemer@pm.me)
